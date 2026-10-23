@@ -30,7 +30,7 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 **Education:** Final Year B.E. in **Computer Science and Engineering** at **University College of Engineering, Dindigul** (Anna University) — *CGPA: 7.5 / 10* (2023 – 2027)
+- 🎓 **Education:** Final Year B.E. in **Computer Science and Engineering** at **University College of Engineering, Dindigul** (Anna University)(2023 – 2027)
 - 📍 **Location:** Ramanathapuram, Tamil Nadu, India
 - 🤖 **Focus Area:** Specializing in **Agentic AI**, multi-provider LLM workflows, tool-calling systems, and intelligent workflow automation.
 - 💡 **Hands-on Experience:** Developing autonomous AI agents, integrating LLM APIs (OpenAI, Groq, NVIDIA NIM), building API services with FastAPI, and deploying automated web dashboards with n8n & Docker.
