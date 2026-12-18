@@ -20,17 +20,16 @@ Python, LangChain, LangGraph, RAG and FastAPI.
 - **Education** — B.E. Computer Science and Engineering, University College of Engineering, Dindigul (2023–2027)
 - **Location** — Ramanathapuram, Tamil Nadu, India
 - **Focus** — Agentic AI, RAG systems, LLM applications and intelligent automation
-- **Currently learning** — Machine Learning, PyTorch, SQL and MLOps
 - **Goal** — AI Engineer / AI-ML Engineer role in India, open to internships and entry-level opportunities
 
 ---
 
 ## Tech Stack
 
-**Languages**
+**Programming & Backend**
 
 ![Python](https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-000000?style=flat-square&logo=fastapi&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-000000?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-000000?style=flat-square&logo=css3&logoColor=white)
 
@@ -39,18 +38,19 @@ Python, LangChain, LangGraph, RAG and FastAPI.
 ![LangChain](https://img.shields.io/badge/LangChain-000000?style=flat-square&logo=langchain&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-000000?style=flat-square&logo=langgraph&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG-000000?style=flat-square&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-000000?style=flat-square&logoColor=white)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-000000?style=flat-square&logoColor=white)
+![AI Agents](https://img.shields.io/badge/AI_Agents-000000?style=flat-square&logoColor=white)
+![LLM Applications](https://img.shields.io/badge/LLM_Applications-000000?style=flat-square&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logoColor=white)
+![Quantization](https://img.shields.io/badge/Quantization-000000?style=flat-square&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-000000?style=flat-square&logo=n8n&logoColor=white)
 
-**Backend & Tools**
+**Tools & DevOps**
 
-![FastAPI](https://img.shields.io/badge/FastAPI-000000?style=flat-square&logo=fastapi&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-000000?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-000000?style=flat-square&logo=visualstudiocode&logoColor=white)
+![uv](https://img.shields.io/badge/uv-000000?style=flat-square&logo=python&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-000000?style=flat-square&logo=figma&logoColor=white)
 
 ---
 
@@ -68,6 +68,18 @@ Python, LangChain, LangGraph, RAG and FastAPI.
 
 ![Vishal's GitHub Stats](https://github-readme-stats.vercel.app/api?username=vishalulagu&show_icons=true&theme=graywhite&hide_border=true&title_color=000000&icon_color=000000&text_color=333333&bg_color=ffffff)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vishalulagu&layout=compact&theme=graywhite&hide_border=true&title_color=000000&text_color=333333&bg_color=ffffff)
+
+</div>
+
+---
+
+## Contributions
+
+<div align="center">
+
+![Contribution Snake](https://raw.githubusercontent.com/vishalulagu/vishalulagu/output/github-contribution-grid-snake.svg)
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=vishalulagu&theme=graywhite&hide_border=true&background=ffffff&ring=000000&fire=000000&currStreakLabel=000000)
 
 </div>
 
