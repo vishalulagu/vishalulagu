@@ -4,7 +4,7 @@
 
 # VISHAL U
 
-### Aspiring AI Engineer · Python Developer
+### · Artificial Intelligence · Python 
 
 Final-year Computer Science student building AI applications with
 Python, LangChain, LangGraph, RAG and FastAPI.
@@ -53,25 +53,6 @@ Python, LangChain, LangGraph, RAG and FastAPI.
 ![GitHub](https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=white)
 ![uv](https://img.shields.io/badge/uv-000000?style=flat-square&logo=python&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-000000?style=flat-square&logo=figma&logoColor=white)
-
----
-
-## Certifications
-
-- Programming with Python 3.X — Simplilearn
-- n8n Course: No Code AI Agent Builder — Simplilearn
-- n8n Quickstart — n8n Academy
-
----
-
-## GitHub Stats
-
-<div align="center">
-
-![Vishal's GitHub Stats](https://github-readme-stats.vercel.app/api?username=vishalulagu&show_icons=true&theme=graywhite&hide_border=true&title_color=000000&icon_color=000000&text_color=333333&bg_color=ffffff)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vishalulagu&layout=compact&theme=graywhite&hide_border=true&title_color=000000&text_color=333333&bg_color=ffffff)
-
-</div>
 
 ---
 
